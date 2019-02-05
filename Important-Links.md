@@ -1,0 +1,1 @@
+[Design Pattern Types](https://www.dofactory.com/net/design-patterns)
