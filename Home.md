@@ -1,5 +1,9 @@
 # Welcome to the Design Patterns wiki!
 
+### Each pattern describes a problem which occurs over and over again in our environment, and then describes the core of the solution to that problem, in such a way that you can use this solution a million times over, without ever doing it the same way twice.
+
+- Christopher Alexander
+
 _Design patterns are solutions to software design problems you find again and again in real-world application development. Patterns are about reusable designs and interactions of objects._
 
 ## 1.) Observer Pattern 
